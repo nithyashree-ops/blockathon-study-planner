@@ -10,65 +10,65 @@ Study Tracker is an all-in-one productivity platform for students that helps use
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-### 👤 User Management
+### User Management
 - User Registration & Login
 - Secure Authentication
 - Password Reset
 - User Profile Management
 - Personalized Dashboard
 
-### 📅 Study Planning
+###  Study Planning
 - Create Daily Study Plans
 - Weekly & Monthly Schedules
 - Subject-wise Timetable
 - Calendar View
 - Study Session Scheduling
 
-### ⏱️ Study Session Tracker
+###  Study Session Tracker
 - Start/Stop Study Timer
 - Pomodoro Technique Support
 - Session History
 - Total Study Hours Tracking
 - Focus Time Monitoring
 
-### ✅ Task Management
+### Task Management
 - Create To-Do Lists
 - Add Assignments & Projects
 - Edit/Delete Tasks
 - Task Prioritization
 - Mark Tasks as Completed
 
-### 🎯 Goal Setting
+### Goal Setting
 - Daily Goals
 - Weekly Goals
 - Semester Targets
 - Goal Progress Tracking
 - Goal Completion Analytics
 
-### 📊 Analytics Dashboard
+### Analytics Dashboard
 - Daily Productivity Reports
 - Weekly Study Reports
 - Subject-wise Performance Charts
 - Time Distribution Analysis
 - Study Streak Monitoring
 
-### 🔔 Smart Reminders
+###  Smart Reminders
 - Assignment Deadlines
 - Exam Notifications
 - Study Session Alerts
 - Push Notifications
 - Email Reminders
 
-### 🏆 Gamification
+### Gamification
 - Achievement Badges
 - Productivity Streaks
 - Reward System
 - Leaderboards
 - Study Challenges
 
-### 📚 Academic Resources
+###  Academic Resources
 - Notes Storage
 - Resource Library
 - Assignment Tracker
@@ -77,7 +77,7 @@ Study Tracker is an all-in-one productivity platform for students that helps use
 
 ---
 
-## 🤖 AI-Powered Features
+##  AI-Powered Features
 
 ### AI Study Assistant
 - Answer Academic Questions
@@ -106,7 +106,7 @@ Study Tracker is an all-in-one productivity platform for students that helps use
 
 ---
 
-## 💻 Technology Stack
+##  Technology Stack
 
 ### Frontend
 - HTML5
@@ -145,7 +145,7 @@ Study Tracker is an all-in-one productivity platform for students that helps use
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 study-tracker/
 │
@@ -172,7 +172,7 @@ study-tracker/
 
 ---
 
-## 🌟 Future Enhancements
+##  Future Enhancements
 
 - Voice-Based Study Assistant
 - Speech-to-Text Notes
@@ -187,7 +187,7 @@ study-tracker/
 
 ---
 
-## 🔒 Security Features
+##  Security Features
 
 - Encrypted Password Storage
 - Secure Authentication
@@ -198,7 +198,7 @@ study-tracker/
 
 ---
 
-## 🎯 Expected Benefits
+## Expected Benefits
 
 - Improved Time Management
 - Better Study Consistency
@@ -208,30 +208,4 @@ study-tracker/
 - Effective Goal Achievement
 
 ---
-
-## 🛠️ Installation
-
-```bash
-git clone https://github.com/yourusername/study-tracker.git
-cd study-tracker
-npm install
-npm start
-```
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Developed By
-
-**Your Name**
-
-B.Tech Artificial Intelligence & Data Science
-
-Student Productivity & Learning Management System
-
----
-
-⭐ If you like this project, don't forget to star the repository!
+\ou like this project, don't forget to star the repository!
